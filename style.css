@@ -1,0 +1,39 @@
+/* =========================================================
+   FLUXO SOLO — ESTILOS CUSTOMIZADOS (style.css)
+   ========================================================= */
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+}
+
+/* Barra de rolagem refinada */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Suavização para transições de abas e cartões */
+.period-btn,
+button,
+input,
+select {
+  transition: all 0.18s ease-in-out;
+}
